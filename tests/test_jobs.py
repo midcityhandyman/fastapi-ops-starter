@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 import httpx
 import pytest
-from sqlalchemy import select, update
+from sqlalchemy import select
 
 from app.db import jobs, outbox
 from app.ingest import ingest_event
